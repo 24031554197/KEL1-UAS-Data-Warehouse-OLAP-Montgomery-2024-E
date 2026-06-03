@@ -1,0 +1,337 @@
+2026-06-01 03:26:35,897 [INFO] Async pipeline dimulai – 40 periode
+2026-06-01 03:26:36,383 [INFO] [CSV] 13386 baris – 2017/09
+2026-06-01 03:26:36,383 [INFO] [CSV] 13022 baris – 2017/07
+2026-06-01 03:26:36,383 [INFO] [CSV] 13590 baris – 2017/08
+2026-06-01 03:26:36,449 [INFO] [CSV] 13628 baris – 2017/06
+2026-06-01 03:26:36,959 [INFO] [CSV] 13345 baris – 2018/01
+2026-06-01 03:26:36,992 [INFO] [CSV] 13626 baris – 2017/10
+2026-06-01 03:26:37,015 [INFO] [CSV] 14532 baris – 2017/11
+2026-06-01 03:26:37,017 [INFO] [CSV] 14500 baris – 2017/12
+2026-06-01 03:26:37,025 [INFO] [CSV]     0 baris – 2018/03
+2026-06-01 03:26:37,115 [INFO] [CSV]     0 baris – 2018/04
+2026-06-01 03:26:37,124 [INFO] [CSV]     0 baris – 2018/06
+2026-06-01 03:26:37,134 [INFO] [CSV]     0 baris – 2018/07
+2026-06-01 03:26:37,169 [INFO] [CSV]     0 baris – 2018/08
+2026-06-01 03:26:37,174 [INFO] [CSV]     0 baris – 2018/05
+2026-06-01 03:26:37,179 [INFO] [CSV]     0 baris – 2018/09
+2026-06-01 03:26:37,183 [INFO] [CSV]     0 baris – 2018/10
+2026-06-01 03:26:37,193 [INFO] [CSV]     0 baris – 2018/12
+2026-06-01 03:26:37,300 [INFO] [CSV]     0 baris – 2018/11
+2026-06-01 03:26:37,716 [INFO] [CSV] 13100 baris – 2018/02
+2026-06-01 03:26:37,847 [INFO] [CSV] 12289 baris – 2019/02
+2026-06-01 03:26:37,867 [INFO] [CSV] 12392 baris – 2019/01
+2026-06-01 03:26:37,908 [INFO] [CSV] 12683 baris – 2019/03
+2026-06-01 03:26:38,402 [INFO] [CSV] 12330 baris – 2019/06
+2026-06-01 03:26:38,409 [INFO] [CSV] 12948 baris – 2019/05
+2026-06-01 03:26:38,409 [INFO] [CSV] 12734 baris – 2019/04
+2026-06-01 03:26:38,660 [INFO] [CSV] 12498 baris – 2019/07
+2026-06-01 03:26:38,892 [INFO] [CSV] 13086 baris – 2019/10
+2026-06-01 03:26:38,954 [INFO] [CSV]     0 baris – 2019/12
+2026-06-01 03:26:38,991 [INFO] [CSV] 12416 baris – 2019/09
+2026-06-01 03:26:39,007 [INFO] [CSV] 12413 baris – 2019/08
+2026-06-01 03:26:39,042 [INFO] [CSV]     0 baris – 2020/02
+2026-06-01 03:26:39,199 [INFO] [CSV]     0 baris – 2020/04
+2026-06-01 03:26:39,291 [INFO] [CSV] 12849 baris – 2019/11
+2026-06-01 03:26:39,309 [INFO] [CSV]     0 baris – 2020/05
+2026-06-01 03:26:39,356 [INFO] [CSV]     0 baris – 2020/06
+2026-06-01 03:26:39,364 [INFO] [CSV] 11987 baris – 2020/01
+2026-06-01 03:26:39,436 [INFO] [CSV]     0 baris – 2020/08
+2026-06-01 03:26:39,449 [INFO] [CSV] 11523 baris – 2020/03
+2026-06-01 03:26:39,656 [INFO] [CSV] 11190 baris – 2020/07
+2026-06-01 03:26:39,676 [INFO] [CSV] 11578 baris – 2020/09
+2026-06-01 03:26:39,704 [INFO] Async pipeline selesai – 307,645 baris – 3.81s
+2026-06-01 03:35:08,048 [INFO] HTTP Request: POST https://telemetry.atoti.io/events/events "HTTP/1.1 403 Forbidden"
+2026-06-01 03:35:46,670 [INFO] HTTP Request: GET http://localhost:9090/versions/rest "HTTP/1.1 200 "
+2026-06-01 03:35:46,693 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/ping "HTTP/1.1 200 "
+2026-06-01 03:35:46,985 [INFO] HTTP Request: GET http://localhost:9090/atoti/rest/v2/py4j/configuration "HTTP/1.1 200 "
+2026-06-01 03:35:47,003 [INFO] Callback Server Starting
+2026-06-01 03:35:47,021 [INFO] Socket listening on ('127.0.0.1', 55547)
+2026-06-01 03:36:31,457 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 03:36:31,615 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 03:36:36,493 [ERROR] KeyboardInterrupt while sending command.
+Traceback (most recent call last):
+  File "c:\Users\LEGION\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "c:\Users\LEGION\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\LEGION\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+KeyboardInterrupt
+2026-06-01 03:36:37,268 [INFO] Search for sockets that match local addr ('127.0.0.1', 55550) and remote addr ('127.0.0.1', 25333)
+2026-06-01 03:36:37,270 [INFO] Shutting down matched socket <socket.socket fd=1892, family=2, type=1, proto=0, laddr=('127.0.0.1', 62244), raddr=('127.0.0.1', 25333)>
+2026-06-01 03:36:37,271 [INFO] Close connection stream
+2026-06-01 03:36:37,276 [INFO] Send shutdown request for the Java socket 127.0.0.1, remote port 55550, local port 25333
+2026-06-01 03:36:37,278 [INFO] Close connection
+2026-06-01 03:36:37,280 [INFO] Closing down clientserver connection
+2026-06-01 03:36:37,283 [INFO] Connection is closed
+2026-06-01 03:36:37,284 [INFO] Finished shutdown of socket None
+2026-06-01 03:36:37,287 [INFO] Shutting down the current connection <py4j.clientserver.ClientServerConnection object at 0x000001DE013F2E40>
+2026-06-01 03:36:37,288 [INFO] Close connection stream
+2026-06-01 03:36:37,298 [INFO] Send shutdown request for the Java socket 127.0.0.1, remote port 55550, local port 25333
+2026-06-01 03:36:37,317 [INFO] Close connection
+2026-06-01 03:36:37,348 [INFO] Closing down clientserver connection
+2026-06-01 03:36:37,352 [INFO] Connection is closed
+2026-06-01 03:40:03,957 [INFO] Async pipeline dimulai – 40 periode
+2026-06-01 03:40:04,401 [INFO] [CSV] 13628 baris – 2017/06
+2026-06-01 03:40:04,514 [INFO] [CSV] 13590 baris – 2017/08
+2026-06-01 03:40:04,565 [INFO] [CSV] 13022 baris – 2017/07
+2026-06-01 03:40:04,637 [INFO] [CSV] 13386 baris – 2017/09
+2026-06-01 03:40:04,973 [INFO] [CSV] 13626 baris – 2017/10
+2026-06-01 03:40:05,068 [INFO] [CSV] 14532 baris – 2017/11
+2026-06-01 03:40:05,137 [INFO] [CSV]     0 baris – 2018/03
+2026-06-01 03:40:05,143 [INFO] [CSV] 14500 baris – 2017/12
+2026-06-01 03:40:05,158 [INFO] [CSV] 13345 baris – 2018/01
+2026-06-01 03:40:05,176 [INFO] [CSV]     0 baris – 2018/04
+2026-06-01 03:40:05,201 [INFO] [CSV]     0 baris – 2018/05
+2026-06-01 03:40:05,202 [INFO] [CSV]     0 baris – 2018/06
+2026-06-01 03:40:05,209 [INFO] [CSV]     0 baris – 2018/07
+2026-06-01 03:40:05,233 [INFO] [CSV]     0 baris – 2018/08
+2026-06-01 03:40:05,258 [INFO] [CSV]     0 baris – 2018/09
+2026-06-01 03:40:05,282 [INFO] [CSV]     0 baris – 2018/10
+2026-06-01 03:40:05,294 [INFO] [CSV]     0 baris – 2018/11
+2026-06-01 03:40:05,311 [INFO] [CSV]     0 baris – 2018/12
+2026-06-01 03:40:05,373 [INFO] [CSV] 13100 baris – 2018/02
+2026-06-01 03:40:05,759 [INFO] [CSV] 12392 baris – 2019/01
+2026-06-01 03:40:05,794 [INFO] [CSV] 12289 baris – 2019/02
+2026-06-01 03:40:05,830 [INFO] [CSV] 12683 baris – 2019/03
+2026-06-01 03:40:05,835 [INFO] [CSV] 12734 baris – 2019/04
+2026-06-01 03:40:06,267 [INFO] [CSV] 12330 baris – 2019/06
+2026-06-01 03:40:06,289 [INFO] [CSV] 12948 baris – 2019/05
+2026-06-01 03:40:06,307 [INFO] [CSV] 12413 baris – 2019/08
+2026-06-01 03:40:06,339 [INFO] [CSV] 12498 baris – 2019/07
+2026-06-01 03:40:06,404 [INFO] [CSV]     0 baris – 2019/12
+2026-06-01 03:40:06,872 [INFO] [CSV] 12416 baris – 2019/09
+2026-06-01 03:40:06,872 [INFO] [CSV] 11987 baris – 2020/01
+2026-06-01 03:40:06,902 [INFO] [CSV]     0 baris – 2020/02
+2026-06-01 03:40:06,975 [INFO] [CSV]     0 baris – 2020/04
+2026-06-01 03:40:06,977 [INFO] [CSV] 13086 baris – 2019/10
+2026-06-01 03:40:07,011 [INFO] [CSV]     0 baris – 2020/05
+2026-06-01 03:40:07,013 [INFO] [CSV] 12849 baris – 2019/11
+2026-06-01 03:40:07,013 [INFO] [CSV]     0 baris – 2020/06
+2026-06-01 03:40:07,052 [INFO] [CSV]     0 baris – 2020/08
+2026-06-01 03:40:07,233 [INFO] [CSV] 11523 baris – 2020/03
+2026-06-01 03:40:07,310 [INFO] [CSV] 11190 baris – 2020/07
+2026-06-01 03:40:07,325 [INFO] [CSV] 11578 baris – 2020/09
+2026-06-01 03:40:07,350 [INFO] Async pipeline selesai – 307,645 baris – 3.39s
+2026-06-01 03:47:53,529 [INFO] Async pipeline dimulai – 40 periode
+2026-06-01 03:47:53,962 [INFO] [CSV] 13628 baris – 2017/06
+2026-06-01 03:47:54,078 [INFO] [CSV] 13386 baris – 2017/09
+2026-06-01 03:47:54,112 [INFO] [CSV] 13590 baris – 2017/08
+2026-06-01 03:47:54,113 [INFO] [CSV] 13022 baris – 2017/07
+2026-06-01 03:47:54,546 [INFO] [CSV] 14532 baris – 2017/11
+2026-06-01 03:47:54,550 [INFO] [CSV] 13626 baris – 2017/10
+2026-06-01 03:47:54,613 [INFO] [CSV] 13345 baris – 2018/01
+2026-06-01 03:47:54,699 [INFO] [CSV]     0 baris – 2018/03
+2026-06-01 03:47:54,710 [INFO] [CSV] 14500 baris – 2017/12
+2026-06-01 03:47:54,731 [INFO] [CSV]     0 baris – 2018/05
+2026-06-01 03:47:54,732 [INFO] [CSV]     0 baris – 2018/04
+2026-06-01 03:47:54,751 [INFO] [CSV]     0 baris – 2018/06
+2026-06-01 03:47:54,759 [INFO] [CSV]     0 baris – 2018/07
+2026-06-01 03:47:54,767 [INFO] [CSV]     0 baris – 2018/08
+2026-06-01 03:47:54,774 [INFO] [CSV]     0 baris – 2018/09
+2026-06-01 03:47:54,783 [INFO] [CSV]     0 baris – 2018/10
+2026-06-01 03:47:54,793 [INFO] [CSV]     0 baris – 2018/11
+2026-06-01 03:47:54,874 [INFO] [CSV]     0 baris – 2018/12
+2026-06-01 03:47:55,098 [INFO] [CSV] 13100 baris – 2018/02
+2026-06-01 03:47:55,354 [INFO] [CSV] 12289 baris – 2019/02
+2026-06-01 03:47:55,363 [INFO] [CSV] 12392 baris – 2019/01
+2026-06-01 03:47:55,521 [INFO] [CSV] 12683 baris – 2019/03
+2026-06-01 03:47:55,587 [INFO] [CSV] 12734 baris – 2019/04
+2026-06-01 03:47:55,855 [INFO] [CSV] 12330 baris – 2019/06
+2026-06-01 03:47:55,861 [INFO] [CSV] 12948 baris – 2019/05
+2026-06-01 03:47:56,009 [INFO] [CSV] 12498 baris – 2019/07
+2026-06-01 03:47:56,048 [INFO] [CSV] 12413 baris – 2019/08
+2026-06-01 03:47:56,079 [INFO] [CSV]     0 baris – 2019/12
+2026-06-01 03:47:56,371 [INFO] [CSV] 12416 baris – 2019/09
+2026-06-01 03:47:56,383 [INFO] [CSV] 13086 baris – 2019/10
+2026-06-01 03:47:56,419 [INFO] [CSV]     0 baris – 2020/02
+2026-06-01 03:47:56,466 [INFO] [CSV]     0 baris – 2020/04
+2026-06-01 03:47:56,503 [INFO] [CSV] 12849 baris – 2019/11
+2026-06-01 03:47:56,509 [INFO] [CSV] 11987 baris – 2020/01
+2026-06-01 03:47:56,537 [INFO] [CSV]     0 baris – 2020/05
+2026-06-01 03:47:56,540 [INFO] [CSV]     0 baris – 2020/06
+2026-06-01 03:47:56,552 [INFO] [CSV]     0 baris – 2020/08
+2026-06-01 03:47:56,782 [INFO] [CSV] 11523 baris – 2020/03
+2026-06-01 03:47:56,836 [INFO] [CSV] 11190 baris – 2020/07
+2026-06-01 03:47:56,854 [INFO] [CSV] 11578 baris – 2020/09
+2026-06-01 03:47:56,877 [INFO] Async pipeline selesai – 307,645 baris – 3.35s
+2026-06-01 03:51:24,743 [INFO] HTTP Request: POST https://telemetry.atoti.io/events/events "HTTP/1.1 403 Forbidden"
+2026-06-01 03:51:53,987 [INFO] HTTP Request: GET http://localhost:9090/versions/rest "HTTP/1.1 200 "
+2026-06-01 03:51:54,020 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/ping "HTTP/1.1 200 "
+2026-06-01 03:51:54,287 [INFO] HTTP Request: GET http://localhost:9090/atoti/rest/v2/py4j/configuration "HTTP/1.1 200 "
+2026-06-01 03:51:54,305 [INFO] Callback Server Starting
+2026-06-01 03:51:54,311 [INFO] Socket listening on ('127.0.0.1', 52246)
+2026-06-01 03:52:29,066 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 03:52:29,130 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 03:55:42,532 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 03:57:20,248 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 03:59:34,125 [INFO] Closing down clientserver connection
+2026-06-01 03:59:34,127 [INFO] Closing down clientserver connection
+2026-06-01 03:59:34,128 [INFO] Closing down clientserver connection
+2026-06-01 03:59:34,129 [INFO] Closing down clientserver connection
+2026-06-01 03:59:34,130 [INFO] Callback Server Shutting Down
+2026-06-01 04:00:04,841 [INFO] HTTP Request: GET http://localhost:9090/versions/rest "HTTP/1.1 200 "
+2026-06-01 04:00:04,865 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/ping "HTTP/1.1 200 "
+2026-06-01 04:00:05,092 [INFO] HTTP Request: GET http://localhost:9090/atoti/rest/v2/py4j/configuration "HTTP/1.1 200 "
+2026-06-01 04:00:05,109 [INFO] Callback Server Starting
+2026-06-01 04:00:05,124 [INFO] Socket listening on ('127.0.0.1', 52692)
+2026-06-01 04:01:12,958 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:14,505 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:14,539 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:18,181 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:21,274 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:21,299 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:22,128 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:22,361 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:38,428 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:38,440 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:38,714 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:38,871 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:01:59,943 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:00,266 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:00,379 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:00,487 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:00,602 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:01,042 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:01,074 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:01,853 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:01,985 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:02,066 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:12,825 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:12,847 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:12,864 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:12,895 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:12,934 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:12,967 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:02:13,330 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-01 04:02:15,918 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-01 04:32:19,130 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,166 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,189 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,222 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,285 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,321 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,365 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-01 04:32:19,661 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-01 04:32:19,830 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,848 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,866 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,899 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,950 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:19,964 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-01 04:32:20,048 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-01 04:32:20,154 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:20,170 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:20,206 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-01 04:32:20,225 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-01 04:32:20,484 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-01 04:44:32,673 [INFO] Closing down clientserver connection
+2026-06-01 04:44:32,675 [INFO] Closing down clientserver connection
+2026-06-01 04:44:32,677 [INFO] Closing down clientserver connection
+2026-06-01 04:44:32,678 [INFO] Closing down clientserver connection
+2026-06-01 04:44:32,679 [INFO] Callback Server Shutting Down
+2026-06-03 22:36:56,062 [INFO] Async pipeline dimulai – 40 periode
+2026-06-03 22:36:56,581 [INFO] [CSV] 13628 baris – 2017/06
+2026-06-03 22:36:56,581 [INFO] [CSV] 13590 baris – 2017/08
+2026-06-03 22:36:56,592 [INFO] [CSV] 13022 baris – 2017/07
+2026-06-03 22:36:56,722 [INFO] [CSV] 13386 baris – 2017/09
+2026-06-03 22:36:57,066 [INFO] [CSV] 14532 baris – 2017/11
+2026-06-03 22:36:57,225 [INFO] [CSV] 13626 baris – 2017/10
+2026-06-03 22:36:57,229 [INFO] [CSV] 13345 baris – 2018/01
+2026-06-03 22:36:57,240 [INFO] [CSV] 14500 baris – 2017/12
+2026-06-03 22:36:57,259 [INFO] [CSV]     0 baris – 2018/03
+2026-06-03 22:36:57,276 [INFO] [CSV]     0 baris – 2018/05
+2026-06-03 22:36:57,277 [INFO] [CSV]     0 baris – 2018/04
+2026-06-03 22:36:57,290 [INFO] [CSV]     0 baris – 2018/06
+2026-06-03 22:36:57,299 [INFO] [CSV]     0 baris – 2018/07
+2026-06-03 22:36:57,311 [INFO] [CSV]     0 baris – 2018/08
+2026-06-03 22:36:57,318 [INFO] [CSV]     0 baris – 2018/09
+2026-06-03 22:36:57,339 [INFO] [CSV]     0 baris – 2018/10
+2026-06-03 22:36:57,341 [INFO] [CSV]     0 baris – 2018/11
+2026-06-03 22:36:57,348 [INFO] [CSV]     0 baris – 2018/12
+2026-06-03 22:36:57,488 [INFO] [CSV] 13100 baris – 2018/02
+2026-06-03 22:36:57,802 [INFO] [CSV] 12392 baris – 2019/01
+2026-06-03 22:36:57,819 [INFO] [CSV] 12289 baris – 2019/02
+2026-06-03 22:36:57,872 [INFO] [CSV] 12683 baris – 2019/03
+2026-06-03 22:36:57,982 [INFO] [CSV] 12734 baris – 2019/04
+2026-06-03 22:36:58,373 [INFO] [CSV] 12948 baris – 2019/05
+2026-06-03 22:36:58,373 [INFO] [CSV] 12330 baris – 2019/06
+2026-06-03 22:36:58,375 [INFO] [CSV] 12498 baris – 2019/07
+2026-06-03 22:36:58,381 [INFO] [CSV] 12413 baris – 2019/08
+2026-06-03 22:36:58,454 [INFO] [CSV]     0 baris – 2019/12
+2026-06-03 22:36:58,811 [INFO] [CSV] 13086 baris – 2019/10
+2026-06-03 22:36:58,853 [INFO] [CSV] 12416 baris – 2019/09
+2026-06-03 22:36:58,857 [INFO] [CSV]     0 baris – 2020/02
+2026-06-03 22:36:58,903 [INFO] [CSV] 11987 baris – 2020/01
+2026-06-03 22:36:58,906 [INFO] [CSV]     0 baris – 2020/04
+2026-06-03 22:36:58,907 [INFO] [CSV] 12849 baris – 2019/11
+2026-06-03 22:36:58,947 [INFO] [CSV]     0 baris – 2020/05
+2026-06-03 22:36:58,963 [INFO] [CSV]     0 baris – 2020/06
+2026-06-03 22:36:58,980 [INFO] [CSV]     0 baris – 2020/08
+2026-06-03 22:36:59,256 [INFO] [CSV] 11190 baris – 2020/07
+2026-06-03 22:36:59,261 [INFO] [CSV] 11578 baris – 2020/09
+2026-06-03 22:36:59,271 [INFO] [CSV] 11523 baris – 2020/03
+2026-06-03 22:36:59,298 [INFO] Async pipeline selesai – 307,645 baris – 3.23s
+2026-06-03 23:08:27,029 [INFO] HTTP Request: POST https://telemetry.atoti.io/events/events "HTTP/1.1 403 Forbidden"
+2026-06-03 23:08:52,327 [INFO] HTTP Request: GET http://localhost:9090/versions/rest "HTTP/1.1 200 "
+2026-06-03 23:08:52,355 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/ping "HTTP/1.1 200 "
+2026-06-03 23:08:52,607 [INFO] HTTP Request: GET http://localhost:9090/atoti/rest/v2/py4j/configuration "HTTP/1.1 200 "
+2026-06-03 23:08:52,621 [INFO] Callback Server Starting
+2026-06-03 23:08:52,648 [INFO] Socket listening on ('127.0.0.1', 53443)
+2026-06-03 23:12:52,595 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:12:54,193 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:12:54,232 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:12:57,649 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:01,684 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:01,702 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:02,362 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:02,498 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:05,334 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:05,345 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:05,587 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:05,697 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:30,350 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:30,497 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:30,636 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:30,735 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:30,816 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:31,039 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:31,066 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:31,621 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:31,699 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:31,721 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,416 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,439 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,458 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,473 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,518 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,553 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-03 23:13:36,716 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-03 23:13:38,713 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-04 00:42:44,722 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:42:45,763 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:42:46,041 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:42:46,311 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:42:47,485 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:42:49,858 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:42:51,368 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-04 00:43:01,549 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-04 00:43:06,392 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:06,771 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:06,935 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:07,261 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:07,675 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:07,976 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-04 00:43:09,894 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-04 00:43:10,787 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:11,591 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:11,984 [INFO] HTTP Request: POST http://localhost:9090/graphql "HTTP/1.1 200 "
+2026-06-04 00:43:12,082 [INFO] HTTP Request: GET http://localhost:9090/activeviam/pivot/rest/v10/cube/discovery "HTTP/1.1 200 "
+2026-06-04 00:43:15,023 [INFO] HTTP Request: POST http://localhost:9090/activeviam/pivot/rest/v10/cube/query/mdx "HTTP/1.1 200 "
+2026-06-04 02:42:27,220 [INFO] Closing down clientserver connection
+2026-06-04 02:42:27,517 [INFO] Closing down clientserver connection
+2026-06-04 02:42:27,560 [INFO] Closing down clientserver connection
+2026-06-04 02:42:27,562 [INFO] Closing down clientserver connection
+2026-06-04 02:42:27,605 [INFO] Callback Server Shutting Down
